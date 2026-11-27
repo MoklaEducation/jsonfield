@@ -22,6 +22,15 @@ e.g., a configuration field.
 .. _django.contrib.postgres: https://docs.djangoproject.com/en/dev/ref/contrib/postgres/fields/#jsonfield
 
 
+Source ownership
+----------------
+
+This repository owns its package declarations and remains a pinned Git
+dependency. Site requirement locks and Gitlink updates consume reviewed source
+commits. There is no source-to-lab deployment callback, and no image build or
+publication task is required here.
+
+
 Requirements
 ------------
 
